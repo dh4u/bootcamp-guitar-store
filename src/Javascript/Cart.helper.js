@@ -46,6 +46,7 @@ export function initializeCart() {
 }
 
 export function addToCart(item_id, price, quantity, target){
+    initializeCart();
     //alert('src addToCart');
     let cartItems = getCartItems()
         ,i = getItemIndex(item_id)
