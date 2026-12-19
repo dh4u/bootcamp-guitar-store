@@ -2,7 +2,7 @@ import React from 'react';
 // export for others scripts to use
 
 function ViewDetails(props){
-    var rehersalspace = require('../Images/rehersalspace.jpg');
+    var rehersalspace = new URL('../Images/rehersalspace.jpg', import.meta.url).href;
     return(
         <div className="col-md-4">
             <h2>Community</h2>
@@ -35,7 +35,7 @@ function ViewDetails(props){
 }
 
 function HideDetails(props){
-    var rehersalspace = require('../Images/rehersalspace.jpg');
+    var rehersalspace = new URL('../Images/rehersalspace.jpg', import.meta.url).href;
     return(
         <div className="col-md-4">
             <h2>Community</h2>

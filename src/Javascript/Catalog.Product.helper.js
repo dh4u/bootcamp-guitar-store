@@ -1,3 +1,4 @@
+import { imageUrl } from './imageUrl'
 import $ from 'jquery';
 
 export function getProductDetails(item_id){
@@ -12,7 +13,7 @@ export function getProductDetails(item_id){
 // populate the various parts of the page with data from the item in the inventoryArray in localStorage
 export function showProductDetails(item_id){
     let item = getProductDetails(item_id)
-        ,thePic = require(`../${item.image}`)
+        ,thePic = imageUrl(item.image)
         ;
     
     //console.log(item);

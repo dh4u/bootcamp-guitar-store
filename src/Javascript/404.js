@@ -3,7 +3,7 @@ import Button from 'react-bootstrap/Button'
 
 class NotFound extends Component {
   render () {
-    const thePic = require('../Images/404.png');
+    const thePic = new URL('../Images/404.png', import.meta.url).href;
     return(
         <div style={{padding: '50px', alignContent: 'center'}}>
             <div className="container">

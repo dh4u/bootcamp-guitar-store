@@ -1,8 +1,13 @@
 import React from 'react';
 import $ from 'jquery';
-var ReactDOM = require('react-dom');
+import ReactDOM from 'react-dom';
 
-require('jquery-ui/ui/widgets/accordion');
+globalThis.jQuery = $
+await import('jquery-ui/ui/version')
+await import('jquery-ui/ui/keycode')
+await import('jquery-ui/ui/unique-id')
+await import('jquery-ui/ui/widget')
+await import('jquery-ui/ui/widgets/accordion')
 
 class Accordion extends React.Component{
     constructor(props){

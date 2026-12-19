@@ -1,3 +1,4 @@
+import { imageUrl } from './imageUrl'
 import React from 'react'; 
 import {addToCart, showTotalModal} from './Cart.helper';
 
@@ -14,7 +15,7 @@ function buildCatalog(){
     if( inventoryItems.length ){
         for ( i = 0; i < inventoryItems.length; i++  ){
             //get the image
-            let image = require("../" + inventoryItems[i].image );
+            let image = imageUrl(inventoryItems[i].image);
 
             if( i % 3 === 0){
                 catalog += '<!-- start inventory item' + i + '--><div class="row">';      
