@@ -1,3 +1,4 @@
+import { imageUrl } from './imageUrl'
 import $ from 'jquery';
 import {getProductDetails} from './Catalog.Product.helper.js';
 import modal from 'bootstrap';
@@ -45,6 +46,7 @@ export function initializeCart() {
 }
 
 export function addToCart(item_id, price, quantity, target){
+    initializeCart();
     //alert('src addToCart');
     let cartItems = getCartItems()
         ,i = getItemIndex(item_id)
@@ -86,7 +88,7 @@ export function buildCart(type){
             //console.log(productPriceNoFormatting);
             //console.log(cartItems[i].quantity);
             //console.log(getSubtotal(productPriceNoFormatting, cartItems[i].quantity));
-            let image = require("../" + productDetails.image );
+            let image = imageUrl(productDetails.image);
             
             items += '<div class="product"> <div class="info">';
             items += '<div class="row" style="padding-left: 10px;">';

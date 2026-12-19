@@ -3,7 +3,7 @@ import Accordion from './Accordion.js'
 import {buildCart, buildCheckout, checkOut, completePurchase, emptyCart, enableDiscount, getBillingOptions, getCartItems, getShippingOptions, initializeCart, updateQuantity, updateShipping} from './Cart.helper.js';
 import {initializeInventory} from './inventory.js';
 import $ from 'jquery'; 
-require('../CSS/Cart.css');
+import '../CSS/Cart.css';
 
 class Cart extends React.Component{
 

@@ -1,3 +1,5 @@
+import 'bootstrap/dist/css/bootstrap.min.css'
+import 'jquery-ui/themes/base/all.css'
 import React from 'react';
 import ReactDOM from 'react-dom';
 import './index.css';

@@ -3,7 +3,7 @@ import { testCatalog } from './ExaminePath.js';
 
 class Hero extends React.Component{
     render(){
-        var background = require('../Images/hero.jpg');
+        var background = new URL('../Images/hero.jpg', import.meta.url).href;
         if( testCatalog ){
             return(
                 <>
