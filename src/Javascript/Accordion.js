@@ -43,7 +43,7 @@ class Accordion extends React.Component{
     // create element and children
     return React.createElement(
       'div',
-      { className: 'react-jqueryui-accordion' },
+      { id: 'accordion', className: 'react-jqueryui-accordion' },
       this.props.children
     );
   }
